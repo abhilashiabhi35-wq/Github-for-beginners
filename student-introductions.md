@@ -16,12 +16,12 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 
 <!-- Add your introduction below this line -->
 
-### [Your Name Here]
-- **GitHub Username:** sakuni
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
+### [sakuni1629-lgtm]
+- **GitHub Username:** sakuni1629-lgtm
+- **Location:** Galle
+- **Background:** Undergraduate
+- **Learning Goals:** Git/ Github
 - **Fun Fact:** 
-- **Date Added:** 
+- **Date Added:** January 28, 2026
 
 
